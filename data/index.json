@@ -1,33 +1,34 @@
 {
   "latest": {
-    "date": "2026-11-28",
-    "updated_at": "2026-11-28T17:28:33+08:00",
+    "date": "2026-11-29",
+    "updated_at": "2026-11-29T17:29:51+08:00",
     "item_count": 8,
     "top": [
       {
-        "id": "2026-11-28-001",
-        "title": "AI攻破RSA传闻震动学界，公钥加密根基动摇",
-        "category": "AI前沿",
-        "importance_score": 9.0,
-        "url": "https://www.nature.com/articles/d41586-026-03875-6"
+        "id": "2026-11-29-001",
+        "title": "美政府零成本拿走英特尔10%股权",
+        "category": "商业财经",
+        "importance_score": 8.8,
+        "url": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/"
       },
       {
-        "id": "2026-11-28-002",
-        "title": "谷歌DCA：残差连接改为动态路由，训练提速3倍",
-        "category": "AI前沿",
-        "importance_score": 8.5,
-        "url": "https://research.google/blog/supercharging-transformer-residual-connections/"
+        "id": "2026-11-29-002",
+        "title": "韦尼克区百年谜题破解：脑内直录解码语言意图",
+        "category": "科学探索",
+        "importance_score": 8.2,
+        "url": "https://www.nature.com/articles/d41586-026-03800-x"
       },
       {
-        "id": "2026-11-28-003",
-        "title": "FCC批准SpaceX部署百万颗轨道数据中心卫星",
-        "category": "硬核科技",
-        "importance_score": 8.5,
-        "url": "https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/"
+        "id": "2026-11-29-003",
+        "title": "烟草植物成功合成抗癌药紫杉醇",
+        "category": "科学探索",
+        "importance_score": 8.2,
+        "url": "https://www.nature.com/articles/d41586-026-03801-w"
       }
     ]
   },
   "days": [
+    "2026-11-29",
     "2026-11-28",
     "2026-11-27",
     "2026-11-26",
