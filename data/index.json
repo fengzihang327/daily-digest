@@ -1,33 +1,34 @@
 {
   "latest": {
-    "date": "2026-11-29",
-    "updated_at": "2026-11-29T17:29:51+08:00",
+    "date": "2026-11-30",
+    "updated_at": "2026-11-30T18:38:48+08:00",
     "item_count": 8,
     "top": [
       {
-        "id": "2026-11-29-001",
-        "title": "美政府零成本拿走英特尔10%股权",
-        "category": "商业财经",
-        "importance_score": 8.8,
+        "id": "2026-11-30-001",
+        "title": "美国政府强索英特尔10%股权：胁迫式产业政策",
+        "category": "硬核科技",
+        "importance_score": 8.7,
         "url": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/"
       },
       {
-        "id": "2026-11-29-002",
-        "title": "韦尼克区百年谜题破解：脑内直录解码语言意图",
-        "category": "科学探索",
-        "importance_score": 8.2,
-        "url": "https://www.nature.com/articles/d41586-026-03800-x"
+        "id": "2026-11-30-002",
+        "title": "Anthropic 格密码分析突破：加密安全假设的倒计时",
+        "category": "AI前沿",
+        "importance_score": 8.5,
+        "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864"
       },
       {
-        "id": "2026-11-29-003",
-        "title": "烟草植物成功合成抗癌药紫杉醇",
-        "category": "科学探索",
+        "id": "2026-11-30-003",
+        "title": "20亿条凭证裸奔：信息窃取木马如何把个人数字身份打包成商品",
+        "category": "前沿思考",
         "importance_score": 8.2,
-        "url": "https://www.nature.com/articles/d41586-026-03801-w"
+        "url": "https://www.expressvpn.com/research/2billion-credentials-exposed"
       }
     ]
   },
   "days": [
+    "2026-11-30",
     "2026-11-29",
     "2026-11-28",
     "2026-11-27",
