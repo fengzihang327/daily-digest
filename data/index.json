@@ -1,33 +1,34 @@
 {
   "latest": {
-    "date": "2026-12-04",
-    "updated_at": "2026-12-04T10:33:54+08:00",
+    "date": "2026-12-05",
+    "updated_at": "2026-12-05T17:48:33+08:00",
     "item_count": 8,
     "top": [
       {
-        "id": "2026-12-04-001",
-        "title": "巴菲特谢幕：浮存金帝国与复利的最后交接",
-        "category": "商业财经",
-        "importance_score": 9.2,
-        "url": "https://www.ifanr.com/1697143?utm_source=rss&utm_medium=rss&utm_campaign"
-      },
-      {
-        "id": "2026-12-04-002",
-        "title": "MiniMax-M4开源：2.74万亿参数原生多模态MoE",
+        "id": "2026-12-05-001",
+        "title": "NSA紧急推动后量子迁移：P-256椭圆曲线疑被攻破",
         "category": "AI前沿",
-        "importance_score": 8.5,
-        "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+        "importance_score": 9.2,
+        "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html"
       },
       {
-        "id": "2026-12-04-003",
-        "title": "NIH拟强制预印本：生物医学出版规则将改写",
+        "id": "2026-12-05-002",
+        "title": "OpenAI论文意外证明复杂性理论首个超线性下界",
+        "category": "前沿思考",
+        "importance_score": 9.0,
+        "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/"
+      },
+      {
+        "id": "2026-12-05-003",
+        "title": "超级厄尔尼诺见顶，2027年更热",
         "category": "科学探索",
-        "importance_score": 8.2,
-        "url": "https://www.nature.com/articles/d41586-026-03969-1"
+        "importance_score": 8.8,
+        "url": "https://www.nature.com/articles/d41586-026-03976-2"
       }
     ]
   },
   "days": [
+    "2026-12-05",
     "2026-12-04",
     "2026-12-03",
     "2026-12-02",
