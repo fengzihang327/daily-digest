@@ -1,33 +1,34 @@
 {
   "latest": {
-    "date": "2026-12-05",
-    "updated_at": "2026-12-05T17:48:33+08:00",
+    "date": "2026-12-06",
+    "updated_at": "2026-12-06T17:30:27+08:00",
     "item_count": 8,
     "top": [
       {
-        "id": "2026-12-05-001",
-        "title": "NSA紧急推动后量子迁移：P-256椭圆曲线疑被攻破",
+        "id": "2026-12-06-001",
+        "title": "AI攻克四维庞加莱猜想：构造无穷多异种球",
+        "category": "科学探索",
+        "importance_score": 9.2,
+        "url": "https://www.nature.com/articles/d41586-026-03994-0"
+      },
+      {
+        "id": "2026-12-06-002",
+        "title": "AI或已削弱P-256，加密安全基石动摇",
         "category": "AI前沿",
         "importance_score": 9.2,
-        "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html"
+        "url": "https://www.int08h.com/post/how-cooked-are-your-keys/"
       },
       {
-        "id": "2026-12-05-002",
-        "title": "OpenAI论文意外证明复杂性理论首个超线性下界",
-        "category": "前沿思考",
+        "id": "2026-12-06-003",
+        "title": "OpenAI与Anthropic联合披露：AI发现互联网加密底层缺陷",
+        "category": "AI前沿",
         "importance_score": 9.0,
-        "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/"
-      },
-      {
-        "id": "2026-12-05-003",
-        "title": "超级厄尔尼诺见顶，2027年更热",
-        "category": "科学探索",
-        "importance_score": 8.8,
-        "url": "https://www.nature.com/articles/d41586-026-03976-2"
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
       }
     ]
   },
   "days": [
+    "2026-12-06",
     "2026-12-05",
     "2026-12-04",
     "2026-12-03",
