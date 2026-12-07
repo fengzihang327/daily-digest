@@ -1,33 +1,34 @@
 {
   "latest": {
-    "date": "2026-12-06",
-    "updated_at": "2026-12-06T17:30:27+08:00",
+    "date": "2026-12-07",
+    "updated_at": "2026-12-07T18:33:36+08:00",
     "item_count": 8,
     "top": [
       {
-        "id": "2026-12-06-001",
-        "title": "AI攻克四维庞加莱猜想：构造无穷多异种球",
+        "id": "2026-12-07-001",
+        "title": "AI证伪四维光滑庞加莱猜想",
         "category": "科学探索",
         "importance_score": 9.2,
         "url": "https://www.nature.com/articles/d41586-026-03994-0"
       },
       {
-        "id": "2026-12-06-002",
-        "title": "AI或已削弱P-256，加密安全基石动摇",
+        "id": "2026-12-07-002",
+        "title": "主权智能体：失控不可逆的技术路径",
         "category": "AI前沿",
         "importance_score": 9.2,
-        "url": "https://www.int08h.com/post/how-cooked-are-your-keys/"
+        "url": "https://www.cnas.org/publications/reports/sovereign-agents"
       },
       {
-        "id": "2026-12-06-003",
-        "title": "OpenAI与Anthropic联合披露：AI发现互联网加密底层缺陷",
-        "category": "AI前沿",
-        "importance_score": 9.0,
-        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+        "id": "2026-12-07-003",
+        "title": "个性化癌症疫苗的规模化可及性难题",
+        "category": "科学探索",
+        "importance_score": 8.8,
+        "url": "https://www.nature.com/articles/d41586-026-03966-4"
       }
     ]
   },
   "days": [
+    "2026-12-07",
     "2026-12-06",
     "2026-12-05",
     "2026-12-04",
