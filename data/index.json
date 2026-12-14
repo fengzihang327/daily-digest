@@ -1,33 +1,34 @@
 {
   "latest": {
-    "date": "2026-12-13",
-    "updated_at": "2026-12-13T23:02:49+08:00",
+    "date": "2026-12-15",
+    "updated_at": "2026-12-15T00:23:40+08:00",
     "item_count": 8,
     "top": [
       {
-        "id": "2026-12-13-001",
-        "title": "Windows IIS 高危漏洞遭大规模自动化利用",
+        "id": "2026-12-15-001",
+        "title": "GPT-6.3 Astra发布：原生音视频理解与持久模式",
         "category": "AI前沿",
         "importance_score": 9.2,
-        "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra"
       },
       {
-        "id": "2026-12-13-002",
-        "title": "阿尔茨海默病论文图像复用：百元算力查出17个顶级团队",
-        "category": "科学探索",
-        "importance_score": 8.8,
-        "url": "https://science.caseyhandmer.com/alzheimers/"
+        "id": "2026-12-15-002",
+        "title": "GPT-6.3 Astra 发布：原生音视频理解与持续模式，审美成新战场",
+        "category": "AI前沿",
+        "importance_score": 8.5,
+        "url": "https://www.ifanr.com/1700660?utm_source=rss&utm_medium=rss&utm_campaign"
       },
       {
-        "id": "2026-12-13-003",
-        "title": "六国边境系统漏洞泄露政要护照数据",
-        "category": "其他",
+        "id": "2026-12-15-003",
+        "title": "同一班次不同价：算法工资如何动摇护理业",
+        "category": "AI前沿",
         "importance_score": 8.2,
-        "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/"
+        "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay"
       }
     ]
   },
   "days": [
+    "2026-12-15",
     "2026-12-13",
     "2026-12-12",
     "2026-12-10",
