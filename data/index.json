@@ -1,29 +1,29 @@
 {
   "latest": {
     "date": "2026-12-16",
-    "updated_at": "2026-12-16T04:55:10+08:00",
+    "updated_at": "2026-12-16T20:54:46+08:00",
     "item_count": 8,
     "top": [
       {
         "id": "2026-12-16-001",
-        "title": "OpenAI 宣称解决比尔猜想，数学证明进入 AI 时代",
-        "category": "AI前沿",
-        "importance_score": 9.2,
-        "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf"
-      },
-      {
-        "id": "2026-12-16-002",
         "title": "Windows IIS 9.8级漏洞遭AI框架自动化猛攻",
-        "category": "AI前沿",
+        "category": "硬核科技",
         "importance_score": 9.0,
         "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/"
       },
       {
-        "id": "2026-12-16-003",
-        "title": "四年内AI接管数学：菲尔兹奖得主的观察",
+        "id": "2026-12-16-002",
+        "title": "开源AI遭立法围堵：公开信呼吁国会守住第一修正案",
         "category": "AI前沿",
-        "importance_score": 9.0,
-        "url": "https://www.nature.com/articles/d41586-026-04090-z"
+        "importance_score": 8.2,
+        "url": "https://openintelligence.foundation/protect-open-models/"
+      },
+      {
+        "id": "2026-12-16-003",
+        "title": "十年后AI仍难写完整CT报告：81-93%存在重大错误",
+        "category": "AI前沿",
+        "importance_score": 8.2,
+        "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/"
       }
     ]
   },
