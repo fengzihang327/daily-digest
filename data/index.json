@@ -1,33 +1,34 @@
 {
   "latest": {
-    "date": "2026-12-16",
-    "updated_at": "2026-12-16T20:54:46+08:00",
+    "date": "2026-12-17",
+    "updated_at": "2026-12-17T15:48:08+08:00",
     "item_count": 8,
     "top": [
       {
-        "id": "2026-12-16-001",
-        "title": "Windows IIS 9.8级漏洞遭AI框架自动化猛攻",
+        "id": "2026-12-17-001",
+        "title": "Dirty Wrap：Linux 内核八年提权漏洞曝光",
         "category": "硬核科技",
-        "importance_score": 9.0,
-        "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/"
+        "importance_score": 9.2,
+        "url": "https://seclists.org/oss-sec/2026/q4/1214"
       },
       {
-        "id": "2026-12-16-002",
-        "title": "开源AI遭立法围堵：公开信呼吁国会守住第一修正案",
-        "category": "AI前沿",
+        "id": "2026-12-17-002",
+        "title": "Redis确认供应链入侵：26个数据库备份被窃",
+        "category": "硬核科技",
         "importance_score": 8.2,
-        "url": "https://openintelligence.foundation/protect-open-models/"
+        "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
       },
       {
-        "id": "2026-12-16-003",
-        "title": "十年后AI仍难写完整CT报告：81-93%存在重大错误",
-        "category": "AI前沿",
-        "importance_score": 8.2,
-        "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/"
+        "id": "2026-12-17-003",
+        "title": "超高压下镧钪氢实现约0°C超导",
+        "category": "科学探索",
+        "importance_score": 8.0,
+        "url": "https://www.nature.com/articles/d41586-026-03861-y"
       }
     ]
   },
   "days": [
+    "2026-12-17",
     "2026-12-16",
     "2026-12-15",
     "2026-12-13",
