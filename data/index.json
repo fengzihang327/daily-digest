@@ -1,33 +1,34 @@
 {
   "latest": {
-    "date": "2026-12-17",
-    "updated_at": "2026-12-17T15:48:08+08:00",
+    "date": "2026-12-18",
+    "updated_at": "2026-12-18T15:16:03+08:00",
     "item_count": 8,
     "top": [
       {
-        "id": "2026-12-17-001",
-        "title": "Dirty Wrap：Linux 内核八年提权漏洞曝光",
-        "category": "硬核科技",
-        "importance_score": 9.2,
-        "url": "https://seclists.org/oss-sec/2026/q4/1214"
+        "id": "2026-12-18-001",
+        "title": "AI 代理首次为 Signal 编译后机器码完成形式化安全证明",
+        "category": "AI前沿",
+        "importance_score": 8.8,
+        "url": "https://arxiv.org/abs/2612.26424"
       },
       {
-        "id": "2026-12-17-002",
-        "title": "Redis确认供应链入侵：26个数据库备份被窃",
-        "category": "硬核科技",
-        "importance_score": 8.2,
-        "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+        "id": "2026-12-18-002",
+        "title": "Anthropic用Claude智能体挖掘出数万条生物学猜想",
+        "category": "AI前沿",
+        "importance_score": 8.8,
+        "url": "https://www.anthropic.com/conjectures"
       },
       {
-        "id": "2026-12-17-003",
-        "title": "超高压下镧钪氢实现约0°C超导",
-        "category": "科学探索",
-        "importance_score": 8.0,
-        "url": "https://www.nature.com/articles/d41586-026-03861-y"
+        "id": "2026-12-18-003",
+        "title": "Mistral 5 开源双模型：小体量逼近前沿智能",
+        "category": "AI前沿",
+        "importance_score": 8.5,
+        "url": "https://mistral.ai/news/mistral-5/"
       }
     ]
   },
   "days": [
+    "2026-12-18",
     "2026-12-17",
     "2026-12-16",
     "2026-12-15",
