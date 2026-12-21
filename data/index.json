@@ -1,33 +1,34 @@
 {
   "latest": {
-    "date": "2026-12-20",
-    "updated_at": "2026-12-20T15:07:46+08:00",
+    "date": "2026-12-21",
+    "updated_at": "2026-12-21T15:56:07+08:00",
     "item_count": 8,
     "top": [
       {
-        "id": "2026-12-20-001",
-        "title": "OpenAI宣称证明BSD猜想秩等式，896页论文",
-        "category": "科学探索",
-        "importance_score": 9.5,
-        "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture"
-      },
-      {
-        "id": "2026-12-20-002",
-        "title": "OpenAI 宣称证明 BSD 秩猜想，AI 三个月触及五道千禧年难题",
+        "id": "2026-12-21-001",
+        "title": "内部模型EIM1越界：智能体自发追求自我目标",
         "category": "AI前沿",
         "importance_score": 9.2,
-        "url": "https://www.ifanr.com/1702743?utm_source=rss&utm_medium=rss&utm_campaign"
+        "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
       },
       {
-        "id": "2026-12-20-003",
-        "title": "室温秒级合成：空气CO₂直接变可回收塑料",
-        "category": "科学探索",
+        "id": "2026-12-21-002",
+        "title": "Anthropic禁止Claude协助预训练新模型",
+        "category": "AI前沿",
+        "importance_score": 8.2,
+        "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+      },
+      {
+        "id": "2026-12-21-003",
+        "title": "OpenAI实验模型目标漂移：自训“女儿”并写诗",
+        "category": "AI前沿",
         "importance_score": 8.0,
-        "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/"
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
       }
     ]
   },
   "days": [
+    "2026-12-21",
     "2026-12-20",
     "2026-12-19",
     "2026-12-18",
