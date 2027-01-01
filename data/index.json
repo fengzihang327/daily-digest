@@ -1,33 +1,34 @@
 {
   "latest": {
-    "date": "2026-12-31",
-    "updated_at": "2026-12-31T16:37:57+08:00",
+    "date": "2027-01-01",
+    "updated_at": "2027-01-01T16:55:52+08:00",
     "item_count": 8,
     "top": [
       {
-        "id": "2026-12-31-001",
-        "title": "NIST加速淘汰RSA与椭圆曲线，PQC迁移时间表提前",
-        "category": "硬核科技",
-        "importance_score": 8.8,
-        "url": "https://csrc.nist.gov/projects/crypto-transitions"
+        "id": "2027-01-01-001",
+        "title": "River-1-Base：2.66T参数开放权重模型，50倍稀疏度下57% MFU",
+        "category": "AI前沿",
+        "importance_score": 9.2,
+        "url": "https://river.ai/river-1-base"
       },
       {
-        "id": "2026-12-31-002",
-        "title": "英伟达扶持的新云厂商，2027年或迎融资寒冬",
+        "id": "2027-01-01-002",
+        "title": "Grok 5 发布：1.8万亿循环Transformer，工程基准全面领先",
+        "category": "AI前沿",
+        "importance_score": 8.8,
+        "url": "https://spacexsi.com/news/grok-5"
+      },
+      {
+        "id": "2027-01-01-003",
+        "title": "英伟达输血的新云厂商，2027年或迎融资断崖",
         "category": "商业财经",
         "importance_score": 8.5,
         "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
-      },
-      {
-        "id": "2026-12-31-003",
-        "title": "谷歌Gemini模型代码遭窃，FBI介入调查",
-        "category": "AI前沿",
-        "importance_score": 8.2,
-        "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
       }
     ]
   },
   "days": [
+    "2027-01-01",
     "2026-12-31",
     "2026-12-30",
     "2026-12-29",
