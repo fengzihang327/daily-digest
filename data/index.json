@@ -1,33 +1,34 @@
 {
   "latest": {
-    "date": "2027-01-01",
-    "updated_at": "2027-01-01T16:55:52+08:00",
+    "date": "2027-01-02",
+    "updated_at": "2027-01-02T16:31:56+08:00",
     "item_count": 8,
     "top": [
       {
-        "id": "2027-01-01-001",
-        "title": "River-1-Base：2.66T参数开放权重模型，50倍稀疏度下57% MFU",
+        "id": "2027-01-02-001",
+        "title": "2026年LLM回顾：工具循环与想象力级模型",
         "category": "AI前沿",
         "importance_score": 9.2,
-        "url": "https://river.ai/river-1-base"
+        "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
       },
       {
-        "id": "2027-01-01-002",
-        "title": "Grok 5 发布：1.8万亿循环Transformer，工程基准全面领先",
+        "id": "2027-01-02-002",
+        "title": "TRELLIS.3：面向智能体时代的统一3D生成模型",
         "category": "AI前沿",
-        "importance_score": 8.8,
-        "url": "https://spacexsi.com/news/grok-5"
+        "importance_score": 8.5,
+        "url": "https://microsoft.github.io/TRELLIS.3/"
       },
       {
-        "id": "2027-01-01-003",
-        "title": "英伟达输血的新云厂商，2027年或迎融资断崖",
-        "category": "商业财经",
+        "id": "2027-01-02-003",
+        "title": "匿名上传1800万行Lean代码，声称证明朗兰兹互反律",
+        "category": "科学探索",
         "importance_score": 8.5,
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+        "url": "https://www.ifanr.com/1705713?utm_source=rss&utm_medium=rss&utm_campaign"
       }
     ]
   },
   "days": [
+    "2027-01-02",
     "2027-01-01",
     "2026-12-31",
     "2026-12-30",
